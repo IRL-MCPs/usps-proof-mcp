@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "usps-proof": {
+      "type": "http",
+      "url": "https://uspsproof.com/mcp"
+    }
+  }
+}

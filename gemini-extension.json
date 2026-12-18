@@ -1,0 +1,14 @@
+{
+  "name": "usps-proof",
+  "version": "1.0.0",
+  "description": "Format, preview, and dispatch physical USPS First-Class letters and USPS Certified Mail with Return Receipt using a built-in double-window envelope PDF generator and dedicated mailroom fulfillment.",
+  "mcpServers": {
+    "usps-proof": {
+      "type": "http",
+      "url": "https://uspsproof.com/mcp",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

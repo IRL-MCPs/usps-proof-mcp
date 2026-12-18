@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/usps-proof-mcp",
+  "description": "Send physical USPS First-Class and Certified Mail with Return Receipt directly from chat.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/usps-proof-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://uspsproof.com/mcp"
+    }
+  ]
+}
