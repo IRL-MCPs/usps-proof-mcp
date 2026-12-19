@@ -5,12 +5,12 @@
   "author": {
     "name": "IRL-MCPs"
   },
-  "homepage": "https://uspsproof.com",
+  "homepage": "https://mailproofhq.com",
   "license": "MIT",
   "mcpServers": {
     "mailproof": {
       "type": "http",
-      "url": "https://uspsproof.com/mcp"
+      "url": "https://mailproofhq.com/mcp"
     }
   }
 }

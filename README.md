@@ -4,8 +4,8 @@ Independent physical mailroom connector by IRL-MCPs to format, preview, and disp
 
 ## Connect in Claude
 
-1. Open the [connection guide](https://uspsproof.com/connect) and follow the steps for Claude.
-2. Connect to https://uspsproof.com/mcp and sign in with your MailProof account.
+1. Open the [connection guide](https://mailproofhq.com/connect) and follow the steps for Claude.
+2. Connect to https://mailproofhq.com/mcp and sign in with your MailProof account.
 3. Review the requested permissions and approve access for your workspace. Return to the conversation to try a request.
 
 ## What you can ask
@@ -17,5 +17,5 @@ Independent physical mailroom connector by IRL-MCPs to format, preview, and disp
 
 ## Support
 
-Read the [Privacy](https://uspsproof.com/privacy) policy for details about your data.
-For help, visit [Support](https://uspsproof.com/support) or email support@uspsproof.com.
+Read the [Privacy](https://mailproofhq.com/privacy) policy for details about your data.
+For help, visit [Support](https://mailproofhq.com/support) or email support@mailproofhq.com.
