@@ -5,7 +5,7 @@
   "mcpServers": {
     "usps-proof": {
       "type": "http",
-      "url": "https://uspsproof.com/mcp",
+      "url": "https://mailproofhq.com/mcp",
       "oauth": {
         "enabled": true
       }
